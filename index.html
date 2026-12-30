@@ -1,0 +1,396 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shahin Alam | Professional Video Editor</title>
+<meta name="description" content="Shahin Alam - Professional Sports and News Video Editor, Motion Graphics Artist and Digital Storyteller.">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  --bg: #080b12;
+  --panel: #101622;
+  --blue: #477bff;
+  --white: #f5f7fc;
+  --muted: #929bad;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--bg);
+  color: var(--white);
+  font-family: 'DM Sans', sans-serif;
+  line-height: 1.6;
+}
+
+a { color: inherit; text-decoration: none; }
+
+.container {
+  width: min(1120px, 90%);
+  margin: auto;
+}
+
+nav {
+  height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #ffffff12;
+}
+
+.logo {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.logo span { color: var(--blue); }
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  color: #b5bdcc;
+  font-size: 13px;
+}
+
+.nav-links a:hover { color: white; }
+
+.hero {
+  min-height: 650px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  background: #2459e9;
+  filter: blur(170px);
+  opacity: .17;
+  right: -100px;
+  top: 50px;
+}
+
+.hero-content { position: relative; z-index: 1; }
+
+.eyebrow {
+  color: #7fa2ff;
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.hero h1 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(48px, 8vw, 88px);
+  line-height: 1.06;
+  letter-spacing: -4px;
+  margin: 22px 0;
+}
+
+.hero h1 span { color: var(--blue); }
+
+.hero p {
+  max-width: 580px;
+  color: var(--muted);
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 13px 23px;
+  border-radius: 5px;
+  background: var(--blue);
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+  margin-right: 10px;
+  transition: .25s;
+}
+
+.btn:hover { transform: translateY(-3px); }
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid #ffffff35;
+}
+
+section { padding: 90px 0; }
+
+.section-label {
+  color: var(--blue);
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+
+.section-title {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(30px, 5vw, 44px);
+  margin: 12px 0 35px;
+  letter-spacing: -1.5px;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 50px;
+}
+
+.about-text { color: var(--muted); font-size: 15px; }
+
+.about-text p { margin-bottom: 17px; }
+
+.experience {
+  border-left: 1px solid #283348;
+  padding-left: 25px;
+}
+
+.exp-item { margin-bottom: 25px; }
+
+.exp-item h3 { font-size: 17px; }
+
+.exp-item small { color: var(--blue); }
+
+.exp-item p { color: var(--muted); font-size: 13px; }
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.project {
+  background: var(--panel);
+  border: 1px solid #ffffff12;
+  border-radius: 9px;
+  overflow: hidden;
+  transition: .3s;
+}
+
+.project:hover {
+  transform: translateY(-5px);
+  border-color: #477bff70;
+}
+
+.project-visual {
+  height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #182b50, #111725 65%, #18203a);
+  color: #8caeff;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.project-info { padding: 22px; }
+
+.project-info h3 { font-size: 19px; margin-bottom: 6px; }
+
+.project-info p { color: var(--muted); font-size: 13px; }
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skill {
+  padding: 12px 19px;
+  background: var(--panel);
+  border: 1px solid #ffffff15;
+  border-radius: 5px;
+  color: #c4ccda;
+  font-size: 13px;
+}
+
+.contact-box {
+  background: linear-gradient(120deg, #14264b, #101622);
+  border: 1px solid #ffffff15;
+  padding: 55px 35px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.contact-box p {
+  color: var(--muted);
+  margin: 12px auto 25px;
+}
+
+footer {
+  padding: 30px 0;
+  border-top: 1px solid #ffffff12;
+  color: var(--muted);
+  font-size: 12px;
+  text-align: center;
+}
+
+@media(max-width:700px) {
+  .nav-links { gap: 12px; font-size: 11px; }
+  .hero { min-height: 570px; }
+  .hero h1 { letter-spacing: -2px; }
+  .about-grid, .projects { grid-template-columns: 1fr; }
+  section { padding: 65px 0; }
+}
+</style>
+</head>
+
+<body>
+
+<header class="container">
+<nav>
+  <a href="#" class="logo">SHAHIN<span>.</span></a>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#work">Work</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+</header>
+
+<main>
+
+<section class="hero container">
+<div class="hero-content">
+  <div class="eyebrow">VIDEO EDITOR · VISUAL STORYTELLER</div>
+  <h1>Creating Stories.<br><span>Crafting Visuals.</span></h1>
+  <p>
+    I'm Shahin Alam, a professional Video Editor specializing in
+    sports and news content, motion graphics and digital storytelling.
+    I turn ideas into engaging visual experiences.
+  </p>
+  <a href="#work" class="btn">EXPLORE MY WORK ↗</a>
+  <a href="#contact" class="btn btn-outline">LET'S CONNECT</a>
+</div>
+</section>
+
+<section id="about" class="container">
+  <div class="section-label">01 / ABOUT ME</div>
+  <h2 class="section-title">Behind Every Frame, A Story.</h2>
+
+  <div class="about-grid">
+    <div class="about-text">
+      <p>
+        I'm a professional Video Editor from Bangladesh with
+        experience in sports journalism, news production and
+        digital media storytelling.
+      </p>
+      <p>
+        My professional journey includes working with Asia Post,
+        Kalbela News and Khela 71, creating engaging content
+        for digital audiences.
+      </p>
+      <p>
+        I believe great editing is more than cutting footage.
+        It's about rhythm, emotion, storytelling and impact.
+      </p>
+    </div>
+
+    <div class="experience">
+      <div class="exp-item">
+        <h3>Asia Post</h3>
+        <small>JAN 2026 — PRESENT</small>
+        <p>Video Editor · Sports</p>
+      </div>
+      <div class="exp-item">
+        <h3>Kalbela News</h3>
+        <small>NOV 2025 — JAN 2026</small>
+        <p>Video Editor · Sports</p>
+      </div>
+      <div class="exp-item">
+        <h3>Khela 71</h3>
+        <small>JUN 2024 — SEP 2025</small>
+        <p>Video Editor · Sports</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="work" class="container">
+  <div class="section-label">02 / SELECTED WORK</div>
+  <h2 class="section-title">Work That Speaks.</h2>
+
+  <div class="projects">
+    <article class="project">
+      <div class="project-visual">ASIA POST</div>
+      <div class="project-info">
+        <h3>Sports & Digital News</h3>
+        <p>Sports stories, news packages, highlights and social videos.</p>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-visual">KALBELA NEWS</div>
+      <div class="project-info">
+        <h3>Sports Video Production</h3>
+        <p>News editing, interviews and sports storytelling.</p>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-visual">KHELA 71</div>
+      <div class="project-info">
+        <h3>Sports Content</h3>
+        <p>Match reports, sports highlights and digital video content.</p>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="project-visual">CREATIVE WORKS</div>
+      <div class="project-info">
+        <h3>Creative Editing</h3>
+        <p>Short-form videos, cinematic edits and motion graphics.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="skills" class="container">
+  <div class="section-label">03 / EXPERTISE</div>
+  <h2 class="section-title">Tools & Skills.</h2>
+  <div class="skills">
+    <span class="skill">Adobe Premiere Pro</span>
+    <span class="skill">Adobe After Effects</span>
+    <span class="skill">Sports Editing</span>
+    <span class="skill">News Packages</span>
+    <span class="skill">Motion Graphics</span>
+    <span class="skill">Social Media Reels</span>
+    <span class="skill">Color Grading</span>
+    <span class="skill">Audio Editing</span>
+    <span class="skill">Visual Storytelling</span>
+  </div>
+</section>
+
+<section id="contact" class="container">
+  <div class="contact-box">
+    <div class="section-label">04 / GET IN TOUCH</div>
+    <h2 class="section-title">Have a Project in Mind?</h2>
+    <p>Open to remote opportunities, freelance projects and creative collaborations.</p>
+    <a href="mailto:YOUR_EMAIL_HERE" class="btn">CONTACT ME ↗</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  © 2026 Shahin Alam · Video Editor & Visual Storyteller
+</footer>
+
+</body>
+</html>
